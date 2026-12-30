@@ -1,0 +1,11 @@
+@font-face { font-family: Bricolage; src: url(bricolage.woff2) format('woff2'); font-weight: 200 800; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #16211c; font: 17px/1.6 system-ui, 'Segoe UI', sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+.logo { display: block; width: 260px; max-width: 80%; height: auto; }
+h1, h2 { font-family: Bricolage, system-ui, sans-serif; line-height: 1.2; letter-spacing: -.01em; }
+h1 { font-size: 2rem; margin: 2rem 0 .8rem; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 .5rem; }
+p, ul { margin: .7rem 0; } ul { padding-left: 1.3rem; } li { margin: .4rem 0; }
+a { color: #0f5c43; } a:focus-visible { outline: 3px solid #0f5c43; outline-offset: 3px; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #d5deda; color: #4a5852; }
